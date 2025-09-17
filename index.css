@@ -1,0 +1,43 @@
+:root{--bg:#0b1020;--card:#0f1724;--accent:#0ea5ad;--muted:#9ca3af;color-scheme:dark}
+*{box-sizing:border-box}/* Faz largura/altura incluir bordas e paddings */
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,var(--bg),#08101a);color:#e6eef6;line-height:1.5} /* Remove margem padrão do body */
+header{background:rgba(255,255,255,0.03);backdrop-filter:blur(4px);padding:20px 24px;display:flex;align-items:center;justify-content:space-between}/* Define fundo do cabeçalho */
+.brand{display:flex;gap:12px;align-items:center}/* Estiliza a marca/logo */
+.logo{width:48px;height:48px;border-radius:8px;background:linear-gradient(135deg,#0066a8,#00b3b3);display:flex;align-items:center;justify-content:center;font-weight:700}/* Define largura do logo */
+nav a{color:inherit;text-decoration:none;margin-left:14px;font-weight:600} /* Links do menu herdam a cor do pai */
+.container{max-width:1100px;margin:36px auto;padding:0 20px}/* Limita largura do conteúdo */
+.hero{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:start}/* Seção destaque do site */
+.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,.6)} /* Estiliza caixas de conteúdo */
+h1{margin:0 0 8px;font-size:28px}/* Ajusta espaçamento do título */
+h2{margin:0 0 12px;font-size:20px}/* Ajusta espaçamento do subtítulo */
+p{margin:0 0 12px;color:#dce9f2}/* Margem de parágrafos */
+.side-list{list-style:none;padding:0;margin:0}/* Lista lateral sem marcadores */
+.side-list li{padding:10px 8px;border-radius:8px;margin-bottom:8px;background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:16px}/* Layout em grid */
+.film{padding:14px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent)}/* Espaço interno em cards de filme */
+footer{padding:28px 24px;text-align:center;color:var(--muted);margin-top:40px}/* Espaço interno no rodapé */
+a.button{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent);color:#042022;text-decoration:none;font-weight:700} /* Link estilizado como botão */
+.badges{display:flex;gap:8px;flex-wrap:wrap}/* Agrupamento de etiquetas */
+.badge{padding:6px 10px;background:rgba(255,255,255,0.03);border-radius:999px;font-size:13px} /* Estilo de cada etiqueta */
+@media (max-width:880px){.hero{grid-template-columns:1fr}.logo{width:40px;height:40px}}/* Regras para telas menores */
+body{margin:0;font-family:Inter,system-ui,Arial;background:#071018;color:#eaf6fb}
+header{padding:14px 20px;background:rgba(255,255,255,0.02);display:flex;justify-content:space-between;align-items:center}
+a{color:inherit}
+.container{max-width:1100px;margin:28px auto;padding:0 20px}
+.film-block{background:rgba(255,255,255,0.02);padding:18px;border-radius:10px;margin-bottom:14px} /* Bloco de cada filme */
+.meta{font-size:13px;color:#9fb3bd} /* Texto pequeno de meta-info */
+h1{margin:0 0 6px}
+.synopsis{margin-top:8px;color:#dff3fb} /* Estilo de sinopse */
+.section-title{margin-top:20px;margin-bottom:8px;font-size:18px}/* Estilo dos subtítulos */
+.cast{display:flex;gap:12px;flex-wrap:wrap} /* Layout flex para elenco */
+.cast .item{background:rgba(255,255,255,0.02);padding:8px;border-radius:8px}/* Estilo de itens de custo */
+body{margin:0;font-family:Inter,system-ui,Arial;background:#0b1020;color:#e6eef6}
+header{padding:14px 20px;background:rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center}
+nav a{color:inherit;margin-left:14px;text-decoration:none;font-weight:600}
+.container{max-width:800px;margin:30px auto;padding:0 20px}
+.card{background:#0f1724;padding:20px;border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,.6)}
+h1{margin-top:0}
+label{display:block;margin-top:14px;font-weight:600} /* Rótulos em linha própria */
+input,textarea{width:100%;padding:10px;border-radius:8px;border:none;margin-top:6px;background:#1a2436;color:#e6eef6}/* Campos de formulário */
+button{margin-top:16px;padding:10px 16px;border:none;border-radius:8px;background:#0ea5ad;color:#042022;font-weight:700;cursor:pointer}/* Espaço acima do botão */
+footer{padding:24px;text-align:center;color:#9ca3af;margin-top:30px}/* Espaçamento no rodapé */
